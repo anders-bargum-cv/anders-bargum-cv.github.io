@@ -192,7 +192,6 @@ exclude:
   - readme_preview/
   - vendor
   - _pages/blog.md
-  - _pages/cv.md
   - _pages/repositories.md
   - _pages/books.md
   - _pages/dropdown.md
@@ -631,9 +630,10 @@ third_party_libraries:
 # Get external JSON data
 # -----------------------------------------------------------------------------
 
-jekyll_get_json:
-  - data: resume
-    json: assets/json/resume.json # it can also be an url
+# jekyll_get_json disabled so the CV page renders _data/cv.yml instead of assets/json/resume.json
+# jekyll_get_json:
+#   - data: resume
+#     json: assets/json/resume.json
 
 jsonresume:
   - basics
