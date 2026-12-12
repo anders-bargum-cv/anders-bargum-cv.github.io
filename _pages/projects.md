@@ -70,14 +70,19 @@ nav_order: 7
 
 <div class="projects-portfolio">
 
+  <!-- Project: Vocal affect detection -->
+  <div class="project-item">
+    <h2 class="project-title">Vocal Affect Detection</h2>
+    <p class="project-description">
+      At Interhuman AI, we built an audio model that detects vocal affect and social signals, such as emotion and engagement, from speech. Beyond the predicted signals, the model generates a rationale, the cues that serve as evidence, and a reasoning trace explaining why it analysed the speaker the way it did. Try it in the <a href="https://huggingface.co/spaces/Interhuman/inter2-audio-playground" target="_blank">Inter2 Audio Playground</a> on Hugging Face.
+    </p>
+  </div>
+
   <!-- Project 1 -->
   <div class="project-item">
     <h2 class="project-title">Real-time Voice Conversion and Speaker Design</h2>
     <p class="project-description">
-      As part of my doctoral research, I developed a real-time voice conversion system implemented within the Unity game engine via the JUCE/C++ framework. The system enables novel voice synthesis through the manipulation of perceptual speech characteristics, including 'gender' and 'age' attributes, as well as fine-grained prosodic control over pitch parameters. You can try an interactive demonstration on 
-      <a href="https://colab.research.google.com/github/abargum/vc-sd-reproduction/blob/main/demo_colab.ipynb" target="_blank"> <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab">
-      </a>.
-
+      As part of my doctoral research, I developed a real-time voice conversion system implemented within the Unity game engine via the JUCE/C++ framework. The system enables novel voice synthesis through the manipulation of perceptual speech characteristics, including 'gender' and 'age' attributes, as well as fine-grained prosodic control over pitch parameters. You can try it yourself in the <a href="https://huggingface.co/spaces/abargum/voice-design" target="_blank">voice-design Space</a> on Hugging Face.
     </p>
     <div class="video-container">
       <iframe src="https://player.vimeo.com/video/1145741519?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" title="Unity Voice Demo"></iframe>
@@ -101,17 +106,6 @@ nav_order: 7
     </p>
     <div class="video-container">
       <iframe src="https://player.vimeo.com/video/1080172044?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" title="Unified Timbre Transfer"></iframe>
-    </div>
-  </div>
-
-  <!-- Project 4 -->
-  <div class="project-item">
-    <h2 class="project-title">Eye-Driven Electric Guitar</h2>
-    <p class="project-description">
-      As part of a semester project focused on physical modeling for audio synthesis, I developed an eye-driven electric guitar system. The instrument features string dynamics modeled through finite difference schemes, coupled with a Marshall amplifier simulation created via white-box modeling techniques. The system integrates eye-tracking technology to enable performance control, allowing users to play the virtual guitar through ocular movements alone.
-    </p>
-    <div class="video-container">
-      <iframe src="https://www.youtube.com/embed/XFOOWVDlkvQ?si=ktfX26-prNnhQlyO" title="Eye-Driven Electric Guitar" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     </div>
   </div>
 
