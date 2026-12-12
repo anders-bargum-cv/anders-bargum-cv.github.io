@@ -218,3 +218,18 @@ ul.timeline li::before {
      color: var(--global-text-color);
 }
 */
+
+/* date column in the time_table (supports ranges like "Mar 2023 - Mar 2026") */
+span.cv-date {
+  display: inline-block;
+  color: var(--global-theme-color);
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+@media (min-width: 768px) {
+  .cv table.table-cv td {
+    text-align: left;
+  }
+}
