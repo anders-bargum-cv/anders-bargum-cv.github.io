@@ -151,3 +151,33 @@ selected={true}
     pages={427-445},
     keywords={Reviews;Measurement;Real-time systems;Speech processing;Neural networks;Deep learning;Taxonomy;Training;Pipelines;Media;Neural audio synthesis;sound effects;Foley effects;audio signal processing;SFX;generative synthesis},
 }
+
+
+@inproceedings{bargum2026interspeech,
+  abbr={Interspeech},
+  title={Improving Model Expressivity and Speaker Matching in Low-Latency Voice Conversion},
+  author={Bargum, Anders R. and Lajboschitz, Simon and Serafin, Stefania and Erkut, Cumhur},
+  booktitle={Accepted at Interspeech},
+  year={2026},
+  abstract={Real-time voice conversion systems struggle to achieve high speaker similarity in zero-shot scenarios, especially under lightweight computational constraints. This challenge stems from a lack of model expressivity and the difficulty of capturing comprehensive speaker-relevant information within the strict latency requirements. We propose a real-time voice conversion framework that addresses this limitation by adding lost prosody explicitly through an excitation signal and by fusing complementary information into the conventional global speaker embeddings. To ensure robust feature disentanglement, we furthermore employ an encoder-specific information perturbation strategy during training. Our approach maintains causal inference requirements and preserves prosodic and linguistic content while operating under low-latency constraints. Experimental evaluations demonstrate improvements in speaker-matching metrics over state-of-the-art real-time baselines.}
+}
+
+@article{ravi2026socialsignalbench,
+  abbr={arXiv},
+  title={Social Signal Bench: Evidence-Weighted Evaluation of Co-occurring Social Signals in Video and Audio},
+  author={Ravi, Siddharth and Bargum, Anders R. and Anselme, Hugo and Cugia di Sant'Orsola, Patrizio and Cardaci, Alberto and Parragi, Flora Kincso and Borowiec, Vincent and Clemmensen, Line H.},
+  journal={arXiv preprint arXiv:2611.22704},
+  year={2026},
+  html={https://arxiv.org/abs/2611.22704},
+  abstract={Recognizing social signals such as interest and hesitation depends on context, and several signals can co-occur in conversation. Existing affective computing benchmarks rarely test co-occurring signals, and conventional multi-label F1 ignores semantic relationships and annotator disagreement. We introduce Social Signal Bench, a 47-hour densely annotated benchmark with a video dataset (25 hours, ten signals) and an audio-only dataset (22 hours, six signals), each with a public training set and a private expert-labeled test set covering four conversational domains. We also propose Evidence-Weighted F1 (EW-F1), which weights reference labels by annotator evidence and gives graded credit to semantically related predictions. Under a shared protocol, 7B open models post-trained on the benchmark outperform general-purpose frontier models on video and match them on audio.}
+}
+
+@misc{interhuman2026socialsignalbenchdata,
+  abbr={Dataset},
+  title={Social Signal Bench: A Dataset for Social Signals and Engagement in Conversational Video and Audio},
+  author={Ravi, Siddharth and Bargum, Anders R. and Anselme, Hugo and Cugia di Sant'Orsola, Patrizio and Cardaci, Alberto and Parragi, Flora Kincso and Borowiec, Vincent and Clemmensen, Line H.},
+  howpublished={Hugging Face Datasets},
+  year={2026},
+  html={https://huggingface.co/datasets/Interhuman/social-signal-bench},
+  abstract={Benchmark for social signals and engagement in short conversational clips. The video part covers 10 social signals plus engagement; the audio part covers 6 signals plus engagement. The public release contains training sets (about 7,800 video and 7,300 audio clips) with expert-labelled and pseudo-labelled data; expert-labelled private test sets are used for a leaderboard.}
+}
