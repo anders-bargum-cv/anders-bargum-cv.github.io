@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Research Scientist, <a href='https://www.interhuman.ai/'>Interhuman AI</a>
+subtitle: Audio and NLP Research Engineer, <a href='https://www.interhuman.ai/'>Interhuman AI</a>
 
 profile:
   align: right
