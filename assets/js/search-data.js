@@ -16,6 +16,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
+        },{id: "nav-cv",
+          title: "cv",
+          description: "Work and education.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
         },{id: "nav-presentations",
           title: "presentations",
           description: "This page provides details about selected classes and workshops I have taught, as well as relevant talks and dissemination activities I have led.",
@@ -459,7 +466,7 @@ ninja.data = [{
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%61%72%62%61@%63%72%65%61%74%65.%61%61%75.%64%6B", "_blank");
+          window.open("mailto:%61%62%61%72%67%75%6D@%67%6D%61%69%6C.%63%6F%6D", "_blank");
         },
       },{
         id: 'social-github',
